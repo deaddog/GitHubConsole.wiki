@@ -75,7 +75,7 @@ The following conditions are supported:
 * `?description{<format>}`: The issue has a description
 
 ###[Functions](#functions)
-Using the syntax `@function{[arg1[@ arg2...]]}` a function can be executed with a set of arguments.
+Using the syntax `@function{[arg1[@arg2...]]}` a function can be executed with a set of arguments.
 Currently only one function is supported: The `@labels` function.
 It lists the labels for the issue.
 The first argument is the format used for each label - all of the above applies to this format.
