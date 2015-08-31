@@ -82,7 +82,7 @@ It lists the labels for the issue.
 The first argument is the format used for each label - all of the above applies to this format.
 The remaining arguments (0, 1 or 2) specify strings that are placed between the labels:
 ```
-?labels{$label}  prints 'bug feature duplicate'
-?labels{$label@ and }  prints 'bug and feature and duplicate'
-?labels{$label@, @ and }  prints 'bug, feature and duplicate'
+@labels{$label}  prints 'bug feature duplicate'
+@labels{$label@ and }  prints 'bug and feature and duplicate'
+@labels{$label@, @ and }  prints 'bug, feature and duplicate'
 ```
