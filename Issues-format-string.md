@@ -53,6 +53,7 @@ $+number = '  2'
 $number+ = '2  '
 $+number+ = ' 2 '
 ```
+
 The following variables support padding:
 * `$number`, `$assignee`
 
